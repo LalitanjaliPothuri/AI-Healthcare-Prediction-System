@@ -1,3 +1,5 @@
+#RENDER LIVE LIK : https://nec-project3-9.onrender.com/
+
 # AI Healthcare System
 
 Lightweight demo combining Streamlit UI, FastAPI backend, and small ML models
