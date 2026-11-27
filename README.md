@@ -1,3 +1,4 @@
+Project Public output render link: "https://nec-project3-9.onrender.com/"
 AI-Powered Healthcare Prediction & Resource Management System
 
 This repository contains a scaffold for an AI-driven healthcare platform.
